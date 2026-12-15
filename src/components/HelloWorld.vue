@@ -10,7 +10,7 @@
       com componentes, templates e estilos.
     </p>
   </div>
-</template>
+</template> 
 
 <script>
 export default {
